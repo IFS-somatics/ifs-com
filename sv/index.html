@@ -322,4 +322,42 @@ Jag är mycket tacksam för Johans arbete och rekommenderar varmt IFS-terapi til
       .finally(function () { btn.disabled = false; btn.value = 'Skicka'; });
   });
 })();
-</script></body></html>
+</script>
+<!-- static button start -->
+<link href="https://static.brevo.com/meetings/assets/embed/popup.css" rel="stylesheet" />
+<script src="https://static.brevo.com/meetings/assets/embed/popup.min.js" type="text/javascript"></script>
+<a class="float-book" href="https://meet.brevo.com/embodiedselfwork/borderless" onclick="BrevoBookingPage.initStaticButton({ url: 'https://meet.brevo.com/embodiedselfwork/borderless' }); return false;">Boka tid</a>
+<!-- static button end -->
+
+<style>
+  .float-book {
+    position: fixed;
+    right: 68px;
+    bottom: 32px;
+    z-index: 9999;
+    display: inline-block;
+    padding: 14px 22px;
+    border: 0;
+    border-radius: 999px;
+    background: #506f72;
+    color: #fff;
+    font: 600 16px/1.2 sans-serif;
+    text-decoration: none;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, .25);
+  }
+  .float-book:hover { background: #3f585a; }
+
+  @media (max-width: 600px) {
+    .float-book {
+      left: 50%;
+      right: auto;
+      bottom: calc(14px + env(safe-area-inset-bottom));
+      transform: translateX(-50%);
+      padding: 10px 16px;
+      font-size: 14px;
+      white-space: nowrap;
+    }
+  }
+
+</style></body></html>
